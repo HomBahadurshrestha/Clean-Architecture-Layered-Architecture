@@ -1,0 +1,7 @@
+C:\Users\Lenovo\source\repos\UILayer\bin\Debug\UILayer.exe.config
+C:\Users\Lenovo\source\repos\UILayer\bin\Debug\UILayer.exe
+C:\Users\Lenovo\source\repos\UILayer\bin\Debug\UILayer.pdb
+C:\Users\Lenovo\source\repos\UILayer\obj\Debug\UILayer.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\UILayer\obj\Debug\UILayer.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\UILayer\obj\Debug\UILayer.exe
+C:\Users\Lenovo\source\repos\UILayer\obj\Debug\UILayer.pdb
